@@ -1,0 +1,15 @@
+{
+  "name": "kek-dek",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@google-cloud/kms": "^5.4.0"
+  }
+}
